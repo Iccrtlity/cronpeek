@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>cronpeek – quick cron tester</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>cronpeek</h1>
+    <p>Enter a cron expression (5 fields: minute hour day month weekday)</p>
+
+    <input type="text" id="cron-input" placeholder="e.g. */15 * * * *" autocomplete="off">
+
+    <div id="error" class="error hidden"></div>
+
+    <div id="output" class="output hidden">
+      <div class="section">
+        <h3>Description</h3>
+        <pre id="description"></pre>
+        <button id="copy-desc">Copy description</button>
+      </div>
+
+      <div class="section">
+        <h3>Next runs (local time)</h3>
+        <ul id="next-runs"></ul>
+        <button id="copy-times">Copy all times</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
